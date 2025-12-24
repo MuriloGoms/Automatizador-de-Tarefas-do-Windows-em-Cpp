@@ -1,0 +1,7 @@
+[24/12/2025 15:20:15] - CMD aberto
+[24/12/2025 15:21:08] - Arquivo aberto 
+[24/12/2025 15:22:03] - Calculadora aberta.
+[24/12/2025 15:30:12] - Arquivo aberto "C:\Riot Games\Riot Client\RiotClientServices.exe"
+[24/12/2025 15:30:57] - Site aberto https://www.netflix.com/browse
+[24/12/2025 15:32:08] - Calculadora aberta.
+[24/12/2025 15:32:52] - Site aberto https://www.clickjogos.com.br/
